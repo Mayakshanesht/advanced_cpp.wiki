@@ -1,4 +1,5 @@
-# Basically There are two types of the programming languages, 
+# Basics
+There are two types of the programming languages, 
 1. Interpreted languages (Python): Here, an Interpreter will interpret the source code and user inputs, that is, it would perform the compilation and running of the code at the same time, and gives the result.
 Characteristics:
 1. They are slow, dynamically typed means data types are need not to be defined, and easy for the rapid prototyping.
@@ -40,6 +41,9 @@ it should end with the help of at the end of the header file,
 2. Main Function: It is the function where the main code will be run, and it will return always the integer output to be 0.
 int main()
 `{`
-`...;`
+`int a,b;`
+`cin>>a;`
+`cout<<a<<"\n";`
 `return 0;`
 `}`
+Inside the main function, we are supposed to define all the variables and perform the operations to produce the output.
