@@ -75,9 +75,9 @@ Inside the main function, we are supposed to define all the variables and perfor
 
 To compile this code, we need to save this as class.cpp file and then run the following command in the terminal,
 ```bash
--std=c++11 <main file name> <class file name> <output name>
+g++ -std=c++11 <main file name> <class file name> -o <output name>
 ```
 
 ```bash
--std=c++11 basic.cpp class
+g++ -std=c++11 basic.cpp -o basic
 ```
