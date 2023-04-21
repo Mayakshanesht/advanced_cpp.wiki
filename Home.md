@@ -26,24 +26,32 @@ Characteristics: It is a machine level and a hardware friendly fast programming 
 `#include <iostream>`
 
 2. Including the file from the current directory,
+
 `#include "class.hpp"`
 
 3. We can also define the constants, inclusion guards with the help of macros,
-`#define G 9.81`
-`#ifndef CLASS_H_INCLUDED`
-`#define CLASS_H_INCLUDED`
+`
+#define G 9.81
+#ifndef CLASS_H_INCLUDED
+#define CLASS_H_INCLUDED
+`
 it should end with the help of at the end of the header file,
+
 `#endif /*CLASS_H_INCLUDED*/`
 
+
 4.Namespace: This allows us to avoid using the same code again and again, and we can replace the with a keyword,
+
 `using namespace std;`
 
 2. Main Function: It is the function where the main code will be run, and it will return always the integer output to be 0.
+`
 int main()
-`{`
-`int a,b;`
-`cin>>a;`
-`cout<<a<<"\n";`
-`return 0;`
-`}`
+{
+int a,b;
+cin>>a;
+cout<<a<<"\n";
+return 0;
+}
+`
 Inside the main function, we are supposed to define all the variables and perform the operations to produce the output.
