@@ -59,10 +59,15 @@ using namespace std;
 ```bash
 int main()
 {
-int a,b;
-cin>>a;
-cout<<a<<"\n";
-return 0;
+    int a,b;
+    std::cout << "enter value of a" << std::endl;
+    std::cin >> a;
+    std::cout << "enter value of b" << std::endl;
+    std::cin>> b;
+    int c=a+b;
+    std::cout<<c<<std::endl;
+    return 0;
+
 }
 ```
 
@@ -74,5 +79,5 @@ To compile this code, we need to save this as class.cpp file and then run the fo
 ```
 
 ```bash
--std=c++11 class.cpp class
+-std=c++11 basic.cpp class
 ```
