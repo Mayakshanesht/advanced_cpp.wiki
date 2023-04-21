@@ -23,11 +23,18 @@ Characteristics: It is a machine level and a hardware friendly fast programming 
 1. Preprocessor directive: This is , how c++ code begins. They are basically provided with the '#" sign followed by the keyword, and tell the compiler what all libraries to included,
 1. It means the compiler should look for this library in the standard folder,
 
-`#include <iostream>`
+```bash
+#include <iostream>
+```
+
 
 2. Including the file from the current directory,
 
-`#include "class.hpp"`
+
+```bash
+#include "class.hpp"
+```
+
 
 3. We can also define the constants, inclusion guards with the help of macros,
 ```bash
@@ -37,7 +44,9 @@ Characteristics: It is a machine level and a hardware friendly fast programming 
 ```
 it should end with the help of at the end of the header file,
 
-`#endif /*CLASS_H_INCLUDED*/`
+```bash
+#endif /*CLASS_H_INCLUDED*/
+```
 
 
 4.Namespace: This allows us to avoid using the same code again and again, and we can replace the with a keyword,
