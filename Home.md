@@ -81,3 +81,8 @@ g++ -std=c++11 <main file name> <class file name> -o <output name>
 ```bash
 g++ -std=c++11 basic.cpp -o basic
 ```
+
+to run it,
+```bash
+./basic
+```
