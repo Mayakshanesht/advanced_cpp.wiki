@@ -41,11 +41,13 @@ it should end with the help of at the end of the header file,
 
 
 4.Namespace: This allows us to avoid using the same code again and again, and we can replace the with a keyword,
+```bash
+using namespace std;
+```
 
-`using namespace std;`
 
 2. Main Function: It is the function where the main code will be run, and it will return always the integer output to be 0.
-`
+```bash
 int main()
 {
 int a,b;
@@ -53,5 +55,6 @@ cin>>a;
 cout<<a<<"\n";
 return 0;
 }
-`
+```
+
 Inside the main function, we are supposed to define all the variables and perform the operations to produce the output.
