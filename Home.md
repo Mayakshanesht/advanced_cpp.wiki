@@ -30,11 +30,11 @@ Characteristics: It is a machine level and a hardware friendly fast programming 
 `#include "class.hpp"`
 
 3. We can also define the constants, inclusion guards with the help of macros,
-`
+```bash
 #define G 9.81
 #ifndef CLASS_H_INCLUDED
 #define CLASS_H_INCLUDED
-`
+```
 it should end with the help of at the end of the header file,
 
 `#endif /*CLASS_H_INCLUDED*/`
