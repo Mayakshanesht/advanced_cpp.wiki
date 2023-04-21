@@ -67,3 +67,12 @@ return 0;
 ```
 
 Inside the main function, we are supposed to define all the variables and perform the operations to produce the output.
+
+To compile this code, we need to save this as class.cpp file and then run the following command in the terminal,
+```bash
+-std=c++11 <main file name> <class file name> <output name>
+```
+
+```bash
+-std=c++11 class.cpp class
+```
